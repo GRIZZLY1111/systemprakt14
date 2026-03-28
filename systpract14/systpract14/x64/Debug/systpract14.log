@@ -1,0 +1,10 @@
+﻿  systpract14.cpp
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\systpract14\systpract14.cpp(42,17): warning C4311: приведение типов: усечение указателя из "LPVOID" в "int"
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\systpract14\systpract14.cpp(42,17): warning C4302: приведение типов: усечение из "LPVOID" к "int"
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\systpract14\systpract14.cpp(45,27): warning C4244: аргумент: преобразование "ULONGLONG" в "unsigned int", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\systpract14\systpract14.cpp(50,55): warning C4244: =: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\systpract14\systpract14.cpp(73,58): warning C4244: =: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\systpract14\systpract14.cpp(80,32): warning C4244: аргумент: преобразование "ULONGLONG" в "unsigned int", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\systpract14\systpract14.cpp(88,56): warning C4244: =: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\systpract14\systpract14.cpp(136,61): warning C4312: приведение типов: преобразование из "int" в "LPVOID" большего размера
+  systpract14.vcxproj -> C:\Users\admin\OneDrive\Рабочий стол\Системное программирование\systpract14\systpract14\x64\Debug\systpract14.exe
